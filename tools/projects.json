@@ -1,0 +1,204 @@
+[
+ {
+  "slug": "corvus",
+  "name": "CORVUS",
+  "repo": "CORVUS",
+  "icon": "target",
+  "lane": "Attack",
+  "color": "pk",
+  "featured": true,
+  "tests": 43,
+  "type": "Web and API vulnerability scanner",
+  "stack": [
+   "Python",
+   "OAST",
+   "CVSS v3.1"
+  ],
+  "desc": "100 detection modules. A decision engine orders tests by expected value, and out-of-band (OAST) checks confirm blind findings and cut false positives."
+ },
+ {
+  "slug": "exonerve",
+  "name": "EXONERVE",
+  "repo": "EXONERVE",
+  "icon": "pulse",
+  "lane": "Detect",
+  "color": "og",
+  "featured": true,
+  "tests": 369,
+  "type": "SOC automation and ransomware containment",
+  "stack": [
+   "Python",
+   "Sigma",
+   "MITRE ATT&CK"
+  ],
+  "desc": "Detects an attack, isolates the host at the network layer and fails over to a standby in 0.8 s. 35 Sigma rules map to 44 ATT&CK techniques."
+ },
+ {
+  "slug": "hivebreach",
+  "name": "HiveBreach",
+  "repo": "HIVEBREACH",
+  "icon": "hive",
+  "lane": "Attack",
+  "color": "am",
+  "featured": true,
+  "tests": 341,
+  "type": "Multi-agent AI pentesting framework",
+  "stack": [
+   "Python",
+   "Multi-agent",
+   "Docker"
+  ],
+  "desc": "41 specialist agents. A deterministic scope check, not an LLM, approves every action, and each one lands in an HMAC-chained audit log."
+ },
+ {
+  "slug": "sentrix",
+  "name": "SENTRIX",
+  "repo": "SENTRIX",
+  "icon": "restore",
+  "lane": "Recover",
+  "color": "bl",
+  "featured": true,
+  "tests": 80,
+  "type": "AI agent for backup recovery readiness",
+  "stack": [
+   "Python",
+   "FastAPI",
+   "React",
+   "LoRA",
+   "Ollama"
+  ],
+  "desc": "A backup marked successful is not proof you can restore it. Recovery evidence decays by tier and restore drills are scheduled automatically."
+ },
+ {
+  "slug": "agentic-os",
+  "name": "Agentic OS Registry",
+  "repo": "Agentic-os-registry",
+  "icon": "registry",
+  "lane": "Assist",
+  "color": "vi",
+  "featured": true,
+  "tests": 130,
+  "type": "Catalogue of AI agents and a controller",
+  "stack": [
+   "Python",
+   "Multi-agent",
+   "Ollama",
+   "Claude Code"
+  ],
+  "desc": "435 AI agents in 30 groups, plus 33 skills. Runs on hosted APIs or a small local model on Ollama through one adapter."
+ },
+ {
+  "slug": "stegosuite",
+  "name": "Secure StegoSuite",
+  "repo": "GUI-STEGNOGRAPHY",
+  "icon": "lock",
+  "lane": "Protect",
+  "color": "gr",
+  "featured": true,
+  "tests": 26,
+  "type": "Encrypted steganography web app",
+  "stack": [
+   "Python",
+   "Flask",
+   "AES-256-GCM",
+   "Argon2id"
+  ],
+  "desc": "Encrypts a file, then hides it in an image, audio, video or text carrier. Keys come from Argon2id, and a wrong password reveals nothing."
+ },
+ {
+  "slug": "stego-cli",
+  "name": "Steganography CLI",
+  "repo": "STEGNOGRAPHY-CLI",
+  "icon": "terminal",
+  "lane": "Protect",
+  "color": "gr",
+  "featured": false,
+  "tests": 12,
+  "type": "Command-line data hiding",
+  "stack": [
+   "Python",
+   "NumPy"
+  ],
+  "desc": "AES-256-GCM encrypted messages hidden in 3 media types."
+ },
+ {
+  "slug": "axon",
+  "name": "AXON Tree",
+  "repo": "AXON-TREE",
+  "icon": "tree",
+  "lane": "Assist",
+  "color": "vi",
+  "featured": false,
+  "tests": 31,
+  "type": "Claude skill for continuity",
+  "stack": [
+   "Python",
+   "Claude Skills"
+  ],
+  "desc": "Keeps a session's decisions and blockers in a context graph."
+ },
+ {
+  "slug": "zeron",
+  "name": "ZERON",
+  "repo": "ZERON",
+  "icon": "book",
+  "lane": "Assist",
+  "color": "vi",
+  "featured": false,
+  "tests": null,
+  "type": "Claude skill for documents",
+  "stack": [
+   "Claude Skills",
+   "Evals"
+  ],
+  "desc": "Keeps answers about uploaded documents complete and grounded. 10 evaluation cases."
+ },
+ {
+  "slug": "context-map",
+  "name": "Context Map",
+  "repo": "CONTEXT-MAP-SKILL",
+  "icon": "tree",
+  "lane": "Assist",
+  "color": "vi",
+  "featured": false,
+  "tests": null,
+  "type": "Claude skill for session state",
+  "stack": [
+   "Claude Skills",
+   "Markdown"
+  ],
+  "desc": "Saves the state of a session automatically as a compressed map."
+ },
+ {
+  "slug": "aipt",
+  "name": "AIPT",
+  "repo": "AIPT",
+  "icon": "target",
+  "lane": "Attack",
+  "color": "pk",
+  "featured": false,
+  "tests": null,
+  "type": "AI-assisted pentesting reference",
+  "stack": [
+   "Red teaming",
+   "ATT&CK",
+   "OWASP"
+  ],
+  "desc": "Two phase-by-phase methodologies mapped to MITRE ATT&CK and OWASP."
+ },
+ {
+  "slug": "cryptography",
+  "name": "Caesar Cipher",
+  "repo": "CRYPTOGRAPHY",
+  "icon": "key",
+  "lane": "Protect",
+  "color": "gr",
+  "featured": false,
+  "tests": null,
+  "type": "Classical cryptography in Java",
+  "stack": [
+   "Java"
+  ],
+  "desc": "A Caesar cipher with a flow diagram of how it works."
+ }
+]
